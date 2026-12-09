@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope_zh": "Shopify 独立站使用 Meta、Facebook、Instagram 投流的第三方开源与前沿技术发现；仅作方案与工具参考，不替代官方规则。",
   "source_tier": "community_open_source",
-  "generated_at": "2026-12-09T15:55:09+08:00",
+  "generated_at": "2026-12-09T23:31:54+08:00",
   "provider": "GitHub and GitLab public repository metadata APIs",
   "metadata_only": true,
   "searched_queries": 21,
@@ -18,12 +18,12 @@
         "successful_queries": 11,
         "failed_queries": 0,
         "returned_repository_metadata": 440,
-        "reported_total_count_sum": 78616,
+        "reported_total_count_sum": 78720,
         "incomplete_query_count": 0,
-        "hard_rejected_observations": 424,
+        "hard_rejected_observations": 416,
         "below_minimum_quality_observations": 1,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 15,
+        "qualifying_candidate_observations": 23,
         "rate_limit_wait_seconds": 0,
         "rate_limit_deferred_queries": 0,
         "license_enrichment_eligible_projects": 0,
@@ -61,67 +61,67 @@
         "query": "shopify meta ads in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 6307,
+        "reported_total_count": 6319,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:2155BA5:5E29FA5:6B19095E",
+          "request_id": "3078:26F233:1296FAB:35A39DD:6B19746A",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 29,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 39,
+        "hard_rejected_observations": 34,
         "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 1
+        "qualifying_candidate_observations": 6
       },
       {
         "provider": "GitHub",
         "query": "shopify facebook conversions api in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 2824,
+        "reported_total_count": 2822,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:2156398:5E2B70C:6B19095F",
+          "request_id": "3078:26F233:1297FA1:35A678A:6B19746C",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 28,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 38,
-        "below_minimum_quality_observations": 0,
+        "hard_rejected_observations": 36,
+        "below_minimum_quality_observations": 1,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 2
+        "qualifying_candidate_observations": 3
       },
       {
         "provider": "GitHub",
         "query": "meta marketing api mcp in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 11017,
+        "reported_total_count": 11023,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:2156B58:5E2CC43:6B190960",
+          "request_id": "3078:26F233:1298EDE:35A936B:6B19746D",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 27,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
@@ -136,42 +136,42 @@
         "query": "shopify web pixels in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 10186,
+        "reported_total_count": 10201,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:215748B:5E2E594:6B190962",
+          "request_id": "3078:26F233:1299E9F:35AC14B:6B19746F",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 26,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 39,
+        "hard_rejected_observations": 38,
         "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 1
+        "qualifying_candidate_observations": 2
       },
       {
         "provider": "GitHub",
         "query": "meta ads mcp in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 10309,
+        "reported_total_count": 10335,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:2157C07:5E2FAE4:6B190963",
+          "request_id": "3078:26F233:129AC2E:35AE9A1:6B197471",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 25,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
@@ -186,17 +186,17 @@
         "query": "meta conversions api server side tracking in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 25913,
+        "reported_total_count": 25914,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:215841A:5E311D6:6B190964",
+          "request_id": "3078:26F233:129BA76:35B1269:6B197472",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 24,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
@@ -211,92 +211,92 @@
         "query": "shopify functions marketing analytics in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 3328,
+        "reported_total_count": 3326,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:2158B94:5E3273F:6B190965",
+          "request_id": "3078:26F233:129C765:35B37B8:6B197474",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 23,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 38,
-        "below_minimum_quality_observations": 1,
+        "hard_rejected_observations": 40,
+        "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 1
+        "qualifying_candidate_observations": 0
       },
       {
         "provider": "GitHub",
         "query": "shopify agent mcp ecommerce in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 1478,
+        "reported_total_count": 1516,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:2159345:5E33D07:6B190967",
+          "request_id": "3078:26F233:129D70B:35B6528:6B197475",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 22,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 37,
+        "hard_rejected_observations": 34,
         "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 3
+        "qualifying_candidate_observations": 6
       },
       {
         "provider": "GitHub",
         "query": "meta ads creative ai open source in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 6617,
+        "reported_total_count": 6629,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:215999C:5E34F31:6B190968",
+          "request_id": "3078:26F233:129E569:35B8ED5:6B197477",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 21,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 37,
+        "hard_rejected_observations": 38,
         "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 3
+        "qualifying_candidate_observations": 2
       },
       {
         "provider": "GitHub",
         "query": "shopify product feed catalog advertising in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 582,
+        "reported_total_count": 580,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:215A178:5E3658C:6B190969",
+          "request_id": "3078:26F233:129F0BC:35BAFCE:6B197478",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 20,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
@@ -316,12 +316,12 @@
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "18C8:3095E0:215A97C:5E37C3E:6B19096B",
+          "request_id": "3078:26F233:12A0386:35BE564:6B19747A",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 19,
-            "reset_epoch_seconds": 1796802970,
+            "reset_epoch_seconds": 1796830374,
             "resource": "search"
           }
         },
@@ -348,7 +348,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272884a2d4ca9-MSP",
+          "request_id": "a6750fab4b72a1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -380,7 +380,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a672729dbec14ca9-MSP",
+          "request_id": "a6750fbd5e6fa1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -412,7 +412,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272a15a164ca9-MSP",
+          "request_id": "a6750fbf98a9a1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -444,7 +444,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272abaca84ca9-MSP",
+          "request_id": "a6750fc5c829a1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -476,7 +476,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272b058de4ca9-MSP",
+          "request_id": "a6750fc8dba7a1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -508,7 +508,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272c0efaf4ca9-MSP",
+          "request_id": "a6750fd09c4ca1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -540,7 +540,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272c319824ca9-MSP",
+          "request_id": "a6750fd4080da1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -572,7 +572,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272c7ce0a4ca9-MSP",
+          "request_id": "a6750fd7bbbea1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -604,7 +604,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272cbb97e4ca9-MSP",
+          "request_id": "a6750fda4e68a1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -636,7 +636,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a67272cdfb6f4ca9-MSP",
+          "request_id": "a6750fdc789ca1df-MSP",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -663,14 +663,14 @@
   },
   "discovery_efficiency": {
     "returned_repository_metadata": 527,
-    "hard_rejected_observations": 509,
+    "hard_rejected_observations": 501,
     "below_minimum_quality_observations": 1,
     "risk_isolated_observations": 0,
-    "qualifying_candidate_observations": 17,
-    "unique_candidate_count": 14,
+    "qualifying_candidate_observations": 25,
+    "unique_candidate_count": 13,
     "note_zh": "返回条目按每条查询累计，可能含重复项目；唯一候选在硬性许可证、时效、平台关联和风险规则筛选后去重。"
   },
-  "repository_count": 14,
+  "repository_count": 13,
   "warnings": [],
   "safety": {
     "never_clone_or_execute": true,
@@ -754,14 +754,14 @@
         "campaigns",
         "automation"
       ],
-      "stars": 6358,
-      "forks": 970,
-      "hotness_score": 6697.5,
-      "open_issues": 146,
+      "stars": 6439,
+      "forks": 974,
+      "hotness_score": 6779.9,
+      "open_issues": 176,
       "created_at": "2026-11-25T10:35:45Z",
-      "project_age_days": 13,
-      "pushed_at": "2026-12-09T07:49:30Z",
-      "updated_at": "2026-12-09T07:52:39Z",
+      "project_age_days": 14,
+      "pushed_at": "2026-12-09T15:29:55Z",
+      "updated_at": "2026-12-09T15:25:50Z",
       "age_days": 0,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
@@ -824,246 +824,47 @@
       "status": "candidate_verified_metadata"
     },
     {
-      "source_id": "oss-86b1fe6eb8f14bfe",
+      "source_id": "oss-56056ad1538e7c71",
       "source_tier": "community_open_source",
-      "publisher": "GitHub / faborsky",
+      "publisher": "GitHub / Insightful-Pipe",
       "provider": "GitHub",
-      "repository": "faborsky/meta-ads-app",
-      "title_zh": "开源项目：faborsky/meta-ads-app",
-      "description_original": "Python CLI for managing Facebook & Instagram ads via the Meta Marketing API. Built for AI agents (Claude Code) and scripts, with safe dry-run defaults.",
-      "canonical_url": "https://github.com/faborsky/meta-ads-app",
-      "homepage_url": null,
+      "repository": "Insightful-Pipe/ecommerce-skills",
+      "title_zh": "开源项目：Insightful-Pipe/ecommerce-skills",
+      "description_original": "Free Claude skills for online stores and marketplaces: store reports, promotions, AOV, bundles, inventory, returns, profit on ad spend, Amazon Ads, TikTok Shop and Etsy. Install with npx skills add or as a Claude Code plugin.",
+      "canonical_url": "https://github.com/Insightful-Pipe/ecommerce-skills",
+      "homepage_url": "https://insightfulpipe.com/marketing-claude-skills",
       "default_branch": "main",
       "language": "Python",
       "license_spdx": "MIT",
       "topics": [
-        "claude-code",
-        "cli",
-        "facebook-ads",
-        "instagram-ads",
-        "marketing-api",
-        "marketing-automation",
-        "meta-ads",
-        "python",
-        "campaigns",
-        "automation"
-      ],
-      "stars": 46,
-      "forks": 17,
-      "hotness_score": 51.95,
-      "open_issues": 0,
-      "created_at": "2026-04-06T10:13:54Z",
-      "project_age_days": 246,
-      "pushed_at": "2026-12-09T07:30:15Z",
-      "updated_at": "2026-12-08T01:57:21Z",
-      "age_days": 1,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 11,
-      "discovery_priority_score": 11,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 1,
-      "metadata_evidence_label_zh": "公开元数据较完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "主题标签",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "已有基础公开社区信号",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 MIT",
-        "最近 1 天更新（新技术）",
-        "有基础社区关注",
-        "涉及 Meta 投流或信号",
-        "涉及自动化或 AI 助手"
-      ],
-      "discovery_query": "meta ads creative ai open source in:name,description,readme archived:false",
-      "discovery_queries": [
-        "meta ads creative ai open source in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 1,
-      "capability_exposures": [
-        {
-          "id": "agent_or_mcp_integration",
-          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
-          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
-        }
-      ],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
-        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "candidate_verified_metadata"
-    },
-    {
-      "source_id": "oss-e488f8123e7497db",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / hermoso-ai",
-      "provider": "GitHub",
-      "repository": "hermoso-ai/hermoso",
-      "title_zh": "开源项目：hermoso-ai/hermoso",
-      "description_original": "The open-source AI marketing platform. Make ads, post everywhere, run paid campaigns, send email, automate DMs and build sites from your own AI. Self-host with Docker.",
-      "canonical_url": "https://github.com/hermoso-ai/hermoso",
-      "homepage_url": "https://hermoso.ai",
-      "default_branch": "main",
-      "language": "JavaScript",
-      "license_spdx": "Apache-2.0",
-      "topics": [
-        "advertising",
-        "ai-ad-generator",
-        "ai-agents",
-        "ai-marketing-agent",
-        "buffer-alternative",
-        "email-marketing",
-        "gemini-cli-extension",
-        "google-ads",
-        "hootsuite-alternative",
-        "marketing",
-        "marketing-automation",
-        "mcp",
-        "mcp-server",
-        "meta-ads",
-        "model-context-protocol",
-        "open-source",
-        "self-hosted",
-        "social-media",
-        "social-media-management",
-        "tiktok-ads",
-        "campaigns",
-        "automation"
-      ],
-      "stars": 25,
-      "forks": 7,
-      "hotness_score": 27.45,
-      "open_issues": 6,
-      "created_at": "2026-07-06T12:54:02Z",
-      "project_age_days": 155,
-      "pushed_at": "2026-12-09T06:08:55Z",
-      "updated_at": "2026-12-08T15:54:23Z",
-      "age_days": 0,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 11,
-      "discovery_priority_score": 11,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 1,
-      "metadata_evidence_label_zh": "公开元数据较完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "主题标签",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "已有基础公开社区信号",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 Apache-2.0",
-        "最近 0 天更新（新技术）",
-        "有基础社区关注",
-        "涉及 Meta 投流或信号",
-        "涉及自动化或 AI 助手"
-      ],
-      "discovery_query": "shopify facebook conversions api in:name,description,readme archived:false",
-      "discovery_queries": [
-        "shopify facebook conversions api in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 1,
-      "capability_exposures": [
-        {
-          "id": "potential_external_write",
-          "label_zh": "公开元数据提示可能具有对外发布、排程或评论管理能力",
-          "review_zh": "若后续评估，先逐项确认是否会发布、排程、创建草稿或管理评论；未获得单次书面授权不得连接真实主页。"
-        },
-        {
-          "id": "agent_or_mcp_integration",
-          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
-          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
-        }
-      ],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
-        "若后续评估，先逐项确认是否会发布、排程、创建草稿或管理评论；未获得单次书面授权不得连接真实主页。",
-        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "candidate_verified_metadata"
-    },
-    {
-      "source_id": "oss-b3e433cbf58bff4f",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / supermetrics-public",
-      "provider": "GitHub",
-      "repository": "supermetrics-public/supermetrics-mcp",
-      "title_zh": "开源项目：supermetrics-public/supermetrics-mcp",
-      "description_original": "Remote MCP server for Supermetrics: live marketing data from Google Ads, Meta, GA4, TikTok, LinkedIn, HubSpot and more, plus ad campaign management, in Claude, ChatGPT, Cursor and other MCP clients.",
-      "canonical_url": "https://github.com/supermetrics-public/supermetrics-mcp",
-      "homepage_url": "https://supermetrics.com/mcp",
-      "default_branch": "main",
-      "language": "Python",
-      "license_spdx": "MIT",
-      "topics": [
-        "advertising",
-        "campaign-management",
-        "chatgpt",
+        "agent-skills",
+        "amazon-ads",
         "claude",
-        "facebook-ads",
-        "ga4",
-        "google-ads",
-        "google-analytics",
-        "linkedin-ads",
-        "marketing-analytics",
-        "marketing-data",
-        "mcp",
-        "mcp-server",
-        "meta-ads",
-        "model-context-protocol",
-        "remote-mcp",
-        "supermetrics",
-        "tiktok-ads",
+        "claude-code-plugin",
+        "claude-skills",
+        "ecommerce",
+        "insightfulpipe",
+        "marketing",
+        "shopify",
+        "skill-md",
+        "tiktok-shop",
         "campaigns",
         "reporting",
         "automation"
       ],
-      "stars": 3,
+      "stars": 1,
       "forks": 0,
-      "hotness_score": 3,
-      "open_issues": 8,
-      "created_at": "2026-09-10T12:05:20Z",
-      "project_age_days": 89,
-      "pushed_at": "2026-12-09T06:23:01Z",
-      "updated_at": "2026-12-05T13:04:03Z",
-      "age_days": 3,
+      "hotness_score": 1,
+      "open_issues": 0,
+      "created_at": "2026-10-30T05:44:38Z",
+      "project_age_days": 40,
+      "pushed_at": "2026-12-09T14:56:44Z",
+      "updated_at": "2026-11-09T23:27:46Z",
+      "age_days": 29,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 10,
-      "discovery_priority_score": 10,
+      "quality_score": 11,
+      "discovery_priority_score": 11,
       "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
       "metadata_evidence_score": 1,
       "metadata_evidence_label_zh": "公开元数据较完整",
@@ -1077,25 +878,24 @@
       ],
       "metadata_missing_fields_zh": [],
       "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "已有有限公开社区信号",
+      "public_community_signal_label_zh": "公开社区信号未形成",
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
         "许可证 MIT",
-        "最近 3 天更新（新技术）",
-        "已有公开使用者关注",
+        "最近 29 天更新（新技术）",
+        "直接涉及 Shopify",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
       "discovery_query": "shopify meta ads in:name,description,readme archived:false",
       "discovery_queries": [
         "shopify meta ads in:name,description,readme archived:false",
-        "shopify facebook conversions api in:name,description,readme archived:false",
         "shopify agent mcp ecommerce in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
-      "matching_query_count": 3,
+      "matching_query_count": 2,
       "capability_exposures": [
         {
           "id": "agent_or_mcp_integration",
@@ -1111,78 +911,6 @@
         "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
         "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
         "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "candidate_verified_metadata"
-    },
-    {
-      "source_id": "oss-a5afad812536adb4",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / holmehrdresden",
-      "provider": "GitHub",
-      "repository": "holmehrdresden/claude-marketing-skills",
-      "title_zh": "开源项目：holmehrdresden/claude-marketing-skills",
-      "description_original": "Claude marketing skills: create S-tier Instagram & Facebook ad creatives with Claude + Higgsfield. 50+ proven Meta ad formats, any brand. By holmehr.",
-      "canonical_url": "https://github.com/holmehrdresden/claude-marketing-skills",
-      "homepage_url": "https://holmehr.de",
-      "default_branch": "main",
-      "language": "HTML",
-      "license_spdx": "MIT",
-      "topics": [
-        "campaigns",
-        "creative"
-      ],
-      "stars": 1,
-      "forks": 0,
-      "hotness_score": 1,
-      "open_issues": 0,
-      "created_at": "2026-12-08T15:19:07Z",
-      "project_age_days": 0,
-      "pushed_at": "2026-12-09T06:56:41Z",
-      "updated_at": "2026-12-08T15:51:54Z",
-      "age_days": 0,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 8,
-      "discovery_priority_score": 8,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 0.83,
-      "metadata_evidence_label_zh": "公开元数据部分完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [
-        "主题标签"
-      ],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "公开社区信号未形成",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 MIT",
-        "最近 0 天更新（新技术）",
-        "涉及 Meta 投流或信号"
-      ],
-      "discovery_query": "meta ads creative ai open source in:name,description,readme archived:false",
-      "discovery_queries": [
-        "meta ads creative ai open source in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 1,
-      "capability_exposures": [],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
-        "补齐或人工核对：主题标签。"
       ],
       "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
       "status": "candidate_verified_metadata"
@@ -1222,9 +950,9 @@
       "project_age_days": 143,
       "pushed_at": "2026-10-09T08:53:24Z",
       "updated_at": "2026-10-09T08:53:29Z",
-      "age_days": 60,
+      "age_days": 61,
       "freshness": "updated_within_180_days",
-      "freshness_label_zh": "超过一个月、半年内：最后更新距今 60 天",
+      "freshness_label_zh": "超过一个月、半年内：最后更新距今 61 天",
       "quality_score": 8,
       "discovery_priority_score": 8,
       "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
@@ -1245,7 +973,7 @@
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
         "许可证 MIT",
-        "最后更新距今 60 天（超过一个月，半年内）",
+        "最后更新距今 61 天（超过一个月，半年内）",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
@@ -1278,26 +1006,31 @@
       "status": "candidate_verified_metadata"
     },
     {
-      "source_id": "oss-809aa4128d72129e",
+      "source_id": "oss-a158bbe15691a9f2",
       "source_tier": "community_open_source",
-      "publisher": "GitHub / HyVoid",
+      "publisher": "GitHub / gmvdotdev",
       "provider": "GitHub",
-      "repository": "HyVoid/shopify-cash-flow-forecast-excel-toolkit",
-      "title_zh": "开源项目：HyVoid/shopify-cash-flow-forecast-excel-toolkit",
-      "description_original": " brings raw Shopify payouts, bank clearing account reconciliations, inventory purchase orders (POs), accounts payable (AP) invoices, and paid media ad spend (Meta/Google/TikTok Ads) into a single working capital and liquidity planning workflow. ",
-      "canonical_url": "https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit",
-      "homepage_url": "https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow",
+      "repository": "gmvdotdev/ecommerce-profit-mcp",
+      "title_zh": "开源项目：gmvdotdev/ecommerce-profit-mcp",
+      "description_original": "Offline, zero-network MIT MCP server for e-commerce unit economics, 2026 US Amazon FBA fees, break-even ROAS/CPA, ad CSV audits, bundle simulation & RFM cohorts (BigInt exact cents).",
+      "canonical_url": "https://github.com/gmvdotdev/ecommerce-profit-mcp",
+      "homepage_url": "https://gmv.dev/tools/gmv-ecommerce-profit-mcp",
       "default_branch": "main",
-      "language": "TypeScript",
-      "license_spdx": "Apache-2.0",
+      "language": "JavaScript",
+      "license_spdx": "MIT",
       "topics": [
-        "bank-reconciliation",
-        "cash-flow-forecasting",
-        "dtc",
+        "ai-agents",
+        "amazon-fba",
+        "claude-code",
         "ecommerce",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "offline-first",
+        "rfm",
+        "roas",
         "shopify",
-        "working-capital",
-        "tracking",
+        "unit-economics",
         "campaigns",
         "automation"
       ],
@@ -1305,10 +1038,10 @@
       "forks": 0,
       "hotness_score": 0,
       "open_issues": 0,
-      "created_at": "2026-07-09T03:26:33Z",
-      "project_age_days": 153,
-      "pushed_at": "2026-12-09T03:33:39Z",
-      "updated_at": "2026-12-09T03:33:36Z",
+      "created_at": "2026-12-09T15:07:39Z",
+      "project_age_days": 0,
+      "pushed_at": "2026-12-09T15:07:48Z",
+      "updated_at": "2026-12-09T15:07:50Z",
       "age_days": 0,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
@@ -1330,20 +1063,203 @@
       "public_community_signal_label_zh": "公开社区信号未形成",
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
-        "许可证 Apache-2.0",
+        "许可证 MIT",
         "最近 0 天更新（新技术）",
         "直接涉及 Shopify",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
-      "discovery_query": "shopify functions marketing analytics in:name,description,readme archived:false",
+      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
       "discovery_queries": [
-        "shopify functions marketing analytics in:name,description,readme archived:false"
+        "shopify meta ads in:name,description,readme archived:false",
+        "shopify agent mcp ecommerce in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
-      "matching_query_count": 1,
+      "matching_query_count": 2,
+      "capability_exposures": [
+        {
+          "id": "agent_or_mcp_integration",
+          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
+          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+        }
+      ],
+      "automatic_adoption_allowed": false,
+      "research_status": "research_only",
+      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
+      "manual_review_requirements_zh": [
+        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
+        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
+        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+      ],
+      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
+      "status": "candidate_verified_metadata"
+    },
+    {
+      "source_id": "oss-32c3e0141b3e50bb",
+      "source_tier": "community_open_source",
+      "publisher": "GitHub / gmvdotdev",
+      "provider": "GitHub",
+      "repository": "gmvdotdev/skills",
+      "title_zh": "开源项目：gmvdotdev/skills",
+      "description_original": "Open-source, read-only e-commerce Agent Skills (SKILL.md) for Claude Code, Codex CLI, Cursor, Gemini CLI, and Shopify Sidekick — by GMV (https://gmv.dev)",
+      "canonical_url": "https://github.com/gmvdotdev/skills",
+      "homepage_url": "https://gmv.dev/skills",
+      "default_branch": "main",
+      "language": "JavaScript",
+      "license_spdx": "MIT",
+      "topics": [
+        "ad-creative",
+        "agent-skills",
+        "ai-agents",
+        "amazon-sellers",
+        "claude-code",
+        "codex-cli",
+        "cursor",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "tiktok-shop",
+        "woocommerce",
+        "campaigns",
+        "creative",
+        "automation"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "hotness_score": 0,
+      "open_issues": 0,
+      "created_at": "2026-11-27T17:01:16Z",
+      "project_age_days": 11,
+      "pushed_at": "2026-12-09T15:08:07Z",
+      "updated_at": "2026-12-07T08:13:01Z",
+      "age_days": 2,
+      "freshness": "fresh_within_30_days",
+      "freshness_label_zh": "最近 30 天更新：新技术候选",
+      "quality_score": 11,
+      "discovery_priority_score": 11,
+      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
+      "metadata_evidence_score": 1,
+      "metadata_evidence_label_zh": "公开元数据较完整",
+      "metadata_verified_fields_zh": [
+        "许可证",
+        "足够的公开简介",
+        "主要语言",
+        "主题标签",
+        "默认分支",
+        "更新时间和推送时间"
+      ],
+      "metadata_missing_fields_zh": [],
+      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
+      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
+      "selection_reasons_zh": [
+        "许可证 MIT",
+        "最近 2 天更新（新技术）",
+        "直接涉及 Shopify",
+        "涉及 Meta 投流或信号",
+        "涉及自动化或 AI 助手"
+      ],
+      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
+      "discovery_queries": [
+        "shopify meta ads in:name,description,readme archived:false",
+        "shopify agent mcp ecommerce in:name,description,readme archived:false",
+        "meta ads creative ai open source in:name,description,readme archived:false"
+      ],
+      "discovery_providers": [
+        "GitHub"
+      ],
+      "matching_query_count": 3,
+      "capability_exposures": [
+        {
+          "id": "agent_or_mcp_integration",
+          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
+          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+        }
+      ],
+      "automatic_adoption_allowed": false,
+      "research_status": "research_only",
+      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
+      "manual_review_requirements_zh": [
+        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
+        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
+        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+      ],
+      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
+      "status": "candidate_verified_metadata"
+    },
+    {
+      "source_id": "oss-0d931571e2e5197a",
+      "source_tier": "community_open_source",
+      "publisher": "GitHub / holok1815-S-04",
+      "provider": "GitHub",
+      "repository": "holok1815-S-04/meta-ads-high-cpm-shopify-pixel-auditor",
+      "title_zh": "开源项目：holok1815-S-04/meta-ads-high-cpm-shopify-pixel-auditor",
+      "description_original": "Zero-dependency Shopify & DTC Meta Ads High-CPM auditor CLI: detects 2025/2026 Health & Wellness medical-claim triggers, duplicate GTM containers & webPixelsConfigList / Triple Whale CAPI collisions.",
+      "canonical_url": "https://github.com/holok1815-S-04/meta-ads-high-cpm-shopify-pixel-auditor",
+      "homepage_url": "https://ad-doctor.snapsuite-labs.workers.dev",
+      "default_branch": "main",
+      "language": "JavaScript",
+      "license_spdx": "MIT",
+      "topics": [
+        "conversion-api",
+        "cpm",
+        "ecommerce-seo",
+        "facebook-ads",
+        "gtm",
+        "meta-ads",
+        "meta-pixel",
+        "shopify",
+        "tracking",
+        "campaigns"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "hotness_score": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-09T15:22:06Z",
+      "project_age_days": 0,
+      "pushed_at": "2026-12-09T15:22:12Z",
+      "updated_at": "2026-12-09T15:22:16Z",
+      "age_days": 0,
+      "freshness": "fresh_within_30_days",
+      "freshness_label_zh": "最近 30 天更新：新技术候选",
+      "quality_score": 10,
+      "discovery_priority_score": 10,
+      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
+      "metadata_evidence_score": 1,
+      "metadata_evidence_label_zh": "公开元数据较完整",
+      "metadata_verified_fields_zh": [
+        "许可证",
+        "足够的公开简介",
+        "主要语言",
+        "主题标签",
+        "默认分支",
+        "更新时间和推送时间"
+      ],
+      "metadata_missing_fields_zh": [],
+      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
+      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
+      "selection_reasons_zh": [
+        "许可证 MIT",
+        "最近 0 天更新（新技术）",
+        "直接涉及 Shopify",
+        "涉及 Meta 投流或信号"
+      ],
+      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
+      "discovery_queries": [
+        "shopify meta ads in:name,description,readme archived:false",
+        "shopify facebook conversions api in:name,description,readme archived:false",
+        "shopify web pixels in:name,description,readme archived:false"
+      ],
+      "discovery_providers": [
+        "GitHub"
+      ],
+      "matching_query_count": 3,
       "capability_exposures": [],
       "automatic_adoption_allowed": false,
       "research_status": "research_only",
@@ -1357,90 +1273,17 @@
       "status": "candidate_verified_metadata"
     },
     {
-      "source_id": "oss-61a0c6d0bdb38405",
+      "source_id": "oss-7840b5737a55b8a6",
       "source_tier": "community_open_source",
-      "publisher": "GitHub / fatihsoysalcom",
+      "publisher": "GitHub / byarsaxes",
       "provider": "GitHub",
-      "repository": "fatihsoysalcom/shopify-consent-mode-and-accessibility-checker",
-      "title_zh": "开源项目：fatihsoysalcom/shopify-consent-mode-and-accessibility-checker",
-      "description_original": "A lightweight web demonstration showing how to block pre-consent tracking pixels until explicit user approval is granted, alongside proper WCAG 2.2 focus styling requirements for accessible e-commerce stores.",
-      "canonical_url": "https://github.com/fatihsoysalcom/shopify-consent-mode-and-accessibility-checker",
+      "repository": "byarsaxes/pluck-mcp-x402-agent-template",
+      "title_zh": "开源项目：byarsaxes/pluck-mcp-x402-agent-template",
+      "description_original": "Starter template: call Pluck's Base x402 / MCP ecommerce APIs (TikTok hook scoring, Shopify extract) from Python — free preview mirrors, live-tested.",
+      "canonical_url": "https://github.com/byarsaxes/pluck-mcp-x402-agent-template",
       "homepage_url": null,
-      "default_branch": "main",
-      "language": "HTML",
-      "license_spdx": "MIT",
-      "topics": [
-        "tracking",
-        "shopify"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "hotness_score": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-09T06:04:42Z",
-      "project_age_days": 0,
-      "pushed_at": "2026-12-09T06:04:51Z",
-      "updated_at": "2026-12-09T06:04:54Z",
-      "age_days": 0,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 10,
-      "discovery_priority_score": 10,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 0.83,
-      "metadata_evidence_label_zh": "公开元数据部分完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [
-        "主题标签"
-      ],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "公开社区信号未形成",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 MIT",
-        "最近 0 天更新（新技术）",
-        "直接涉及 Shopify",
-        "涉及 Meta 投流或信号"
-      ],
-      "discovery_query": "shopify web pixels in:name,description,readme archived:false",
-      "discovery_queries": [
-        "shopify web pixels in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 1,
-      "capability_exposures": [],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
-        "补齐或人工核对：主题标签。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "candidate_verified_metadata"
-    },
-    {
-      "source_id": "oss-4eaa3b2da787f4e0",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / matrixneoaiagent",
-      "provider": "GitHub",
-      "repository": "matrixneoaiagent/pluck-mcp-x402-starter",
-      "title_zh": "开源项目：matrixneoaiagent/pluck-mcp-x402-starter",
-      "description_original": "Dependency-free Node.js starter for Pluck MCP + x402 ecommerce/TikTok Shop APIs (URL-to-Markdown, Shopify extract, SEO/GEO audit, hook scoring)",
-      "canonical_url": "https://github.com/matrixneoaiagent/pluck-mcp-x402-starter",
-      "homepage_url": null,
-      "default_branch": "main",
-      "language": "JavaScript",
+      "default_branch": "master",
+      "language": "Python",
       "license_spdx": "MIT",
       "topics": [
         "shopify",
@@ -1450,10 +1293,10 @@
       "forks": 0,
       "hotness_score": 0,
       "open_issues": 0,
-      "created_at": "2026-12-09T07:53:35Z",
+      "created_at": "2026-12-09T14:03:26Z",
       "project_age_days": 0,
-      "pushed_at": "2026-12-09T07:53:43Z",
-      "updated_at": "2026-12-09T07:53:47Z",
+      "pushed_at": "2026-12-09T14:03:34Z",
+      "updated_at": "2026-12-09T14:03:39Z",
       "age_days": 0,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
@@ -1543,7 +1386,7 @@
       "open_issues": 0,
       "created_at": "2026-12-01T15:52:52Z",
       "project_age_days": 7,
-      "pushed_at": "2026-12-09T06:12:23Z",
+      "pushed_at": "2026-12-09T13:29:00Z",
       "updated_at": "2026-12-08T05:38:03Z",
       "age_days": 1,
       "freshness": "fresh_within_30_days",
@@ -1599,6 +1442,90 @@
       "status": "candidate_verified_metadata"
     },
     {
+      "source_id": "oss-cd70f8387b6f8ad9",
+      "source_tier": "community_open_source",
+      "publisher": "GitHub / IamAhmad-R",
+      "provider": "GitHub",
+      "repository": "IamAhmad-R/meta-adops-toolkit",
+      "title_zh": "开源项目：IamAhmad-R/meta-adops-toolkit",
+      "description_original": "Meta AdOps Toolkit: Creative Operations, Account Utilities & Ad Intelligence. An independent Chrome extension for Meta advertising workflows.",
+      "canonical_url": "https://github.com/IamAhmad-R/meta-adops-toolkit",
+      "homepage_url": null,
+      "default_branch": "main",
+      "language": "JavaScript",
+      "license_spdx": "MIT",
+      "topics": [
+        "account-utilities",
+        "ad-intelligence",
+        "adops",
+        "ads-library",
+        "chrome-extension",
+        "creative-operations",
+        "facebook-ads",
+        "manifest-v3",
+        "marketing-tools",
+        "meta-ads",
+        "meta-ads-library",
+        "campaigns",
+        "creative",
+        "automation"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "hotness_score": 0,
+      "open_issues": 0,
+      "created_at": "2026-11-14T19:49:55Z",
+      "project_age_days": 24,
+      "pushed_at": "2026-12-09T15:11:33Z",
+      "updated_at": "2026-12-01T12:20:49Z",
+      "age_days": 8,
+      "freshness": "fresh_within_30_days",
+      "freshness_label_zh": "最近 30 天更新：新技术候选",
+      "quality_score": 9,
+      "discovery_priority_score": 9,
+      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
+      "metadata_evidence_score": 1,
+      "metadata_evidence_label_zh": "公开元数据较完整",
+      "metadata_verified_fields_zh": [
+        "许可证",
+        "足够的公开简介",
+        "主要语言",
+        "主题标签",
+        "默认分支",
+        "更新时间和推送时间"
+      ],
+      "metadata_missing_fields_zh": [],
+      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
+      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
+      "selection_reasons_zh": [
+        "许可证 MIT",
+        "最近 8 天更新（新技术）",
+        "涉及 Meta 投流或信号",
+        "涉及自动化或 AI 助手"
+      ],
+      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
+      "discovery_queries": [
+        "shopify meta ads in:name,description,readme archived:false",
+        "shopify facebook conversions api in:name,description,readme archived:false"
+      ],
+      "discovery_providers": [
+        "GitHub"
+      ],
+      "matching_query_count": 2,
+      "capability_exposures": [],
+      "automatic_adoption_allowed": false,
+      "research_status": "research_only",
+      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
+      "manual_review_requirements_zh": [
+        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
+        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。"
+      ],
+      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
+      "status": "candidate_verified_metadata"
+    },
+    {
       "source_id": "oss-f76367e59b927d0d",
       "source_tier": "community_open_source",
       "publisher": "GitHub / Insightful-Pipe",
@@ -1638,9 +1565,9 @@
       "open_issues": 0,
       "created_at": "2026-10-10T06:10:17Z",
       "project_age_days": 60,
-      "pushed_at": "2026-12-09T00:42:19Z",
+      "pushed_at": "2026-12-09T14:51:40Z",
       "updated_at": "2026-11-12T10:49:42Z",
-      "age_days": 26,
+      "age_days": 27,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
       "quality_score": 9,
@@ -1662,18 +1589,22 @@
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
         "许可证 MIT",
-        "最近 26 天更新（新技术）",
+        "最近 27 天更新（新技术）",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
-      "discovery_query": "shopify product feed catalog advertising in:name,description,readme archived:false",
+      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
       "discovery_queries": [
+        "shopify meta ads in:name,description,readme archived:false",
+        "shopify facebook conversions api in:name,description,readme archived:false",
+        "shopify web pixels in:name,description,readme archived:false",
+        "shopify agent mcp ecommerce in:name,description,readme archived:false",
         "shopify product feed catalog advertising in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
-      "matching_query_count": 1,
+      "matching_query_count": 5,
       "capability_exposures": [
         {
           "id": "agent_or_mcp_integration",
