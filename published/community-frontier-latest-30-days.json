@@ -3,12 +3,12 @@
   "scope_zh": "Shopify 独立站使用 Meta、Facebook、Instagram 投流的第三方开源与前沿技术发现；仅作方案与工具参考，不替代官方规则。；仅展示近 30 天更新的前沿技术候选。",
   "source_tier": "community_open_source",
   "catalog_kind": "frontier_latest_30_days",
-  "generated_at": "2026-12-29T11:38:43+08:00",
-  "parent_catalog_generated_at": "2026-12-29T11:38:43+08:00",
+  "generated_at": "2026-12-29T18:02:07+08:00",
+  "parent_catalog_generated_at": "2026-12-29T18:02:07+08:00",
   "provider": "GitHub and GitLab public repository metadata APIs",
   "metadata_only": true,
   "maximum_age_days": 30,
-  "repository_count": 8,
+  "repository_count": 9,
   "safety": {
     "never_clone_or_execute": true,
     "never_collect_tokens_or_account_data": true,
@@ -91,14 +91,14 @@
         "campaigns",
         "automation"
       ],
-      "stars": 7973,
-      "forks": 1178,
-      "hotness_score": 8385.3,
-      "open_issues": 317,
+      "stars": 8002,
+      "forks": 1182,
+      "hotness_score": 8415.7,
+      "open_issues": 291,
       "created_at": "2026-11-25T10:35:45Z",
       "project_age_days": 33,
-      "pushed_at": "2026-12-29T03:38:01Z",
-      "updated_at": "2026-12-29T03:29:09Z",
+      "pushed_at": "2026-12-29T10:02:10Z",
+      "updated_at": "2026-12-29T09:42:49Z",
       "age_days": 0,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
@@ -126,15 +126,14 @@
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
-      "discovery_query": "meta ads mcp in:name,description,readme archived:false",
+      "discovery_query": "meta ads creative ai open source in:name,description,readme archived:false",
       "discovery_queries": [
-        "meta ads mcp in:name,description,readme archived:false",
         "meta ads creative ai open source in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
-      "matching_query_count": 2,
+      "matching_query_count": 1,
       "capability_exposures": [
         {
           "id": "potential_external_write",
@@ -161,6 +160,179 @@
       "status": "frontier_candidate_metadata",
       "frontier_categories_zh": [
         "营销自动化与广告投放",
+        "AI 智能体、MCP 与工作流自动化"
+      ],
+      "frontier_window_days": 30,
+      "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
+    },
+    {
+      "source_id": "oss-4a531397cb062409",
+      "source_tier": "community_open_source",
+      "publisher": "GitHub / tusharsapra",
+      "provider": "GitHub",
+      "repository": "tusharsapra/ads-audit",
+      "title_zh": "开源项目：tusharsapra/ads-audit",
+      "description_original": "I am Tushar Sapra, a marketing expert with experience across clients and campaigns. I built this skill to audit a brand's Google and Meta ads with whatever access there is, and to hand over two files any client can read: an audit spreadsheet and a short plan of action.",
+      "canonical_url": "https://github.com/tusharsapra/ads-audit",
+      "homepage_url": null,
+      "default_branch": "main",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "topics": [
+        "campaigns"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "hotness_score": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-29T08:34:33Z",
+      "project_age_days": 0,
+      "pushed_at": "2026-12-29T09:26:23Z",
+      "updated_at": "2026-12-29T08:38:01Z",
+      "age_days": 0,
+      "freshness": "fresh_within_30_days",
+      "freshness_label_zh": "最近 30 天更新：新技术候选",
+      "quality_score": 8,
+      "discovery_priority_score": 8,
+      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
+      "metadata_evidence_score": 0.83,
+      "metadata_evidence_label_zh": "公开元数据部分完整",
+      "metadata_verified_fields_zh": [
+        "许可证",
+        "足够的公开简介",
+        "主要语言",
+        "默认分支",
+        "更新时间和推送时间"
+      ],
+      "metadata_missing_fields_zh": [
+        "主题标签"
+      ],
+      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
+      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
+      "selection_reasons_zh": [
+        "许可证 MIT",
+        "最近 0 天更新（新技术）",
+        "涉及 Meta 投流或信号"
+      ],
+      "discovery_query": "meta ads creative ai open source in:name,description,readme archived:false",
+      "discovery_queries": [
+        "meta ads creative ai open source in:name,description,readme archived:false"
+      ],
+      "discovery_providers": [
+        "GitHub"
+      ],
+      "matching_query_count": 1,
+      "capability_exposures": [],
+      "automatic_adoption_allowed": false,
+      "research_status": "research_only",
+      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
+      "manual_review_requirements_zh": [
+        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
+        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
+        "补齐或人工核对：主题标签。"
+      ],
+      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
+      "status": "frontier_candidate_metadata",
+      "frontier_categories_zh": [
+        "营销自动化与广告投放"
+      ],
+      "frontier_window_days": 30,
+      "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
+    },
+    {
+      "source_id": "oss-7b1339e7fbf66eb8",
+      "source_tier": "community_open_source",
+      "publisher": "GitHub / ai-native-closer",
+      "provider": "GitHub",
+      "repository": "ai-native-closer/adsteward-ads-skills",
+      "title_zh": "开源项目：ai-native-closer/adsteward-ads-skills",
+      "description_original": "Six free Google Ads and Meta Ads skills for Claude Code, Codex and other agents. Local CSV reviews, Excel reports and optional AdSteward MCP.",
+      "canonical_url": "https://github.com/ai-native-closer/adsteward-ads-skills",
+      "homepage_url": "https://adsteward.optell.com/?utm_source=github&utm_medium=referral&utm_campaign=ads_skills&utm_content=repository",
+      "default_branch": "main",
+      "language": "Python",
+      "license_spdx": "MIT",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "google-ads",
+        "marketing-automation",
+        "mcp",
+        "meta-ads",
+        "paid-media",
+        "performance-max",
+        "ppc",
+        "campaigns",
+        "reporting",
+        "automation"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "hotness_score": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-29T06:26:59Z",
+      "project_age_days": 0,
+      "pushed_at": "2026-12-29T10:02:02Z",
+      "updated_at": "2026-12-29T06:27:33Z",
+      "age_days": 0,
+      "freshness": "fresh_within_30_days",
+      "freshness_label_zh": "最近 30 天更新：新技术候选",
+      "quality_score": 9,
+      "discovery_priority_score": 9,
+      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
+      "metadata_evidence_score": 1,
+      "metadata_evidence_label_zh": "公开元数据较完整",
+      "metadata_verified_fields_zh": [
+        "许可证",
+        "足够的公开简介",
+        "主要语言",
+        "主题标签",
+        "默认分支",
+        "更新时间和推送时间"
+      ],
+      "metadata_missing_fields_zh": [],
+      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
+      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
+      "selection_reasons_zh": [
+        "许可证 MIT",
+        "最近 0 天更新（新技术）",
+        "涉及 Meta 投流或信号",
+        "涉及自动化或 AI 助手"
+      ],
+      "discovery_query": "meta ads mcp in:name,description,readme archived:false",
+      "discovery_queries": [
+        "meta ads mcp in:name,description,readme archived:false",
+        "meta ads creative ai open source in:name,description,readme archived:false"
+      ],
+      "discovery_providers": [
+        "GitHub"
+      ],
+      "matching_query_count": 2,
+      "capability_exposures": [
+        {
+          "id": "agent_or_mcp_integration",
+          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
+          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+        }
+      ],
+      "automatic_adoption_allowed": false,
+      "research_status": "research_only",
+      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
+      "manual_review_requirements_zh": [
+        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
+        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
+        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+      ],
+      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
+      "status": "frontier_candidate_metadata",
+      "frontier_categories_zh": [
+        "营销自动化与广告投放",
+        "归因、增量与数据分析",
         "AI 智能体、MCP 与工作流自动化"
       ],
       "frontier_window_days": 30,
@@ -199,8 +371,8 @@
         "reporting"
       ],
       "stars": 37,
-      "forks": 8,
-      "hotness_score": 39.8,
+      "forks": 9,
+      "hotness_score": 40.15,
       "open_issues": 0,
       "created_at": "2026-05-05T12:28:44Z",
       "project_age_days": 237,
@@ -306,7 +478,7 @@
       "project_age_days": 195,
       "pushed_at": "2026-12-27T07:10:24Z",
       "updated_at": "2026-12-25T07:23:55Z",
-      "age_days": 3,
+      "age_days": 4,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
       "quality_score": 11,
@@ -328,7 +500,7 @@
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
         "许可证 MIT",
-        "最近 3 天更新（新技术）",
+        "最近 4 天更新（新技术）",
         "直接涉及 Shopify",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
@@ -450,6 +622,104 @@
       "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
     },
     {
+      "source_id": "oss-715fb642deaf94d5",
+      "source_tier": "community_open_source",
+      "publisher": "GitHub / mikrozar-cell",
+      "provider": "GitHub",
+      "repository": "mikrozar-cell/storeintel-mcp",
+      "title_zh": "开源项目：mikrozar-cell/storeintel-mcp",
+      "description_original": "MCP Server for 15 browserless B2B Lead Generation, E-Commerce (Shopify, WooCommerce, Etsy), App Store, Reddit, GitHub & Technical SEO Scrapers",
+      "canonical_url": "https://github.com/mikrozar-cell/storeintel-mcp",
+      "homepage_url": "https://storeintel.cab2web.com/audit",
+      "default_branch": "main",
+      "language": "JavaScript",
+      "license_spdx": "MIT",
+      "topics": [
+        "apify",
+        "b2b-leads",
+        "claude",
+        "claude-desktop",
+        "cursor",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "n8n",
+        "seo-audits",
+        "shopify",
+        "web-scraping",
+        "campaigns",
+        "automation"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "hotness_score": 0,
+      "open_issues": 0,
+      "created_at": "2026-12-08T11:40:00Z",
+      "project_age_days": 20,
+      "pushed_at": "2026-12-29T09:13:57Z",
+      "updated_at": "2026-12-22T12:29:51Z",
+      "age_days": 6,
+      "freshness": "fresh_within_30_days",
+      "freshness_label_zh": "最近 30 天更新：新技术候选",
+      "quality_score": 11,
+      "discovery_priority_score": 11,
+      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
+      "metadata_evidence_score": 1,
+      "metadata_evidence_label_zh": "公开元数据较完整",
+      "metadata_verified_fields_zh": [
+        "许可证",
+        "足够的公开简介",
+        "主要语言",
+        "主题标签",
+        "默认分支",
+        "更新时间和推送时间"
+      ],
+      "metadata_missing_fields_zh": [],
+      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
+      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
+      "selection_reasons_zh": [
+        "许可证 MIT",
+        "最近 6 天更新（新技术）",
+        "直接涉及 Shopify",
+        "涉及 Meta 投流或信号",
+        "涉及自动化或 AI 助手"
+      ],
+      "discovery_query": "shopify web pixels in:name,description,readme archived:false",
+      "discovery_queries": [
+        "shopify web pixels in:name,description,readme archived:false"
+      ],
+      "discovery_providers": [
+        "GitHub"
+      ],
+      "matching_query_count": 1,
+      "capability_exposures": [
+        {
+          "id": "agent_or_mcp_integration",
+          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
+          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+        }
+      ],
+      "automatic_adoption_allowed": false,
+      "research_status": "research_only",
+      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
+      "manual_review_requirements_zh": [
+        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
+        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
+        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+      ],
+      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
+      "status": "frontier_candidate_metadata",
+      "frontier_categories_zh": [
+        "Shopify 原生扩展与店铺能力",
+        "营销自动化与广告投放",
+        "AI 智能体、MCP 与工作流自动化"
+      ],
+      "frontier_window_days": 30,
+      "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
+    },
+    {
       "source_id": "oss-f76ef18197c00d01",
       "source_tier": "community_open_source",
       "publisher": "GitLab / ridloabelian",
@@ -475,7 +745,7 @@
       "project_age_days": 58,
       "pushed_at": "2026-12-21T09:16:09.815Z",
       "updated_at": "2026-12-21T09:16:09.815Z",
-      "age_days": 7,
+      "age_days": 8,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
       "quality_score": 9,
@@ -498,7 +768,7 @@
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
         "许可证 MIT",
-        "最近 7 天更新（新技术）",
+        "最近 8 天更新（新技术）",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
@@ -538,35 +808,47 @@
       "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
     },
     {
-      "source_id": "oss-bb1ff53bc34b880a",
+      "source_id": "oss-60c7800a1ee02645",
       "source_tier": "community_open_source",
-      "publisher": "GitHub / HyVoid",
+      "publisher": "GitHub / HasData",
       "provider": "GitHub",
-      "repository": "HyVoid/shopify-Financial-Reconciliation",
-      "title_zh": "开源项目：HyVoid/shopify-Financial-Reconciliation",
-      "description_original": " transforms fragmented Shopify product-level sales CSV exports, SKU and Bundle Bill of Materials (BOM) landed costs, multi-currency operating expenses (USD, EUR, AED), and bank or Wise statement CSVs into a traceable, side-by-side monthly management P&L and exception audit—without macros or enterprise ERP overhead.",
-      "canonical_url": "https://github.com/HyVoid/shopify-Financial-Reconciliation",
-      "homepage_url": "https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel",
+      "repository": "HasData/facebook-mcp",
+      "title_zh": "开源项目：HasData/facebook-mcp",
+      "description_original": "MCP server for Facebook: a public page or profile by handle with likes, followers, contact details and the post feed with reactions. No Meta developer app. 1,000 free credits every month.",
+      "canonical_url": "https://github.com/HasData/facebook-mcp",
+      "homepage_url": "https://hasdata.com/mcp/facebook",
       "default_branch": "main",
-      "language": "TypeScript",
-      "license_spdx": "Apache-2.0",
+      "language": "JavaScript",
+      "license_spdx": "MIT",
       "topics": [
-        "business-intelligence",
-        "multi-currency",
-        "shopify",
-        "unit-economics",
-        "wise-bank",
-        "campaigns"
+        "ai-agents",
+        "claude",
+        "cursor",
+        "facebook",
+        "facebook-mcp",
+        "hasdata",
+        "lead-enrichment",
+        "llm-tools",
+        "marketing",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "social-media",
+        "web-scraping",
+        "windsurf",
+        "campaigns",
+        "catalog",
+        "automation"
       ],
-      "stars": 0,
+      "stars": 9,
       "forks": 0,
-      "hotness_score": 0,
+      "hotness_score": 9,
       "open_issues": 0,
-      "created_at": "2026-10-29T01:42:46Z",
-      "project_age_days": 61,
-      "pushed_at": "2026-12-29T01:24:18Z",
-      "updated_at": "2026-12-12T04:47:28Z",
-      "age_days": 16,
+      "created_at": "2026-09-10T11:34:19Z",
+      "project_age_days": 109,
+      "pushed_at": "2026-12-29T09:53:00Z",
+      "updated_at": "2026-12-08T04:52:26Z",
+      "age_days": 21,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
       "quality_score": 10,
@@ -584,210 +866,51 @@
       ],
       "metadata_missing_fields_zh": [],
       "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "公开社区信号未形成",
+      "public_community_signal_label_zh": "已有有限公开社区信号",
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
-        "许可证 Apache-2.0",
-        "最近 16 天更新（新技术）",
-        "直接涉及 Shopify",
-        "涉及 Meta 投流或信号"
-      ],
-      "discovery_query": "shopify functions marketing analytics in:name,description,readme archived:false",
-      "discovery_queries": [
-        "shopify functions marketing analytics in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 1,
-      "capability_exposures": [],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "frontier_candidate_metadata",
-      "frontier_categories_zh": [
-        "Shopify 原生扩展与店铺能力",
-        "营销自动化与广告投放"
-      ],
-      "frontier_window_days": 30,
-      "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
-    },
-    {
-      "source_id": "oss-809aa4128d72129e",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / HyVoid",
-      "provider": "GitHub",
-      "repository": "HyVoid/shopify-cash-flow-forecast-excel-toolkit",
-      "title_zh": "开源项目：HyVoid/shopify-cash-flow-forecast-excel-toolkit",
-      "description_original": " brings raw Shopify payouts, bank clearing account reconciliations, inventory purchase orders (POs), accounts payable (AP) invoices, and paid media ad spend (Meta/Google/TikTok Ads) into a single working capital and liquidity planning workflow. ",
-      "canonical_url": "https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit",
-      "homepage_url": "https://www.theseusworkshop.com/l/iybjto?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=dtc-financial-control-cashflow",
-      "default_branch": "main",
-      "language": "TypeScript",
-      "license_spdx": "Apache-2.0",
-      "topics": [
-        "bank-reconciliation",
-        "cash-flow-forecasting",
-        "dtc",
-        "ecommerce",
-        "shopify",
-        "working-capital",
-        "tracking",
-        "campaigns",
-        "automation"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "hotness_score": 0,
-      "open_issues": 0,
-      "created_at": "2026-07-09T03:26:33Z",
-      "project_age_days": 173,
-      "pushed_at": "2026-12-29T01:19:05Z",
-      "updated_at": "2026-12-09T03:33:36Z",
-      "age_days": 20,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 11,
-      "discovery_priority_score": 11,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 1,
-      "metadata_evidence_label_zh": "公开元数据较完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "主题标签",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "公开社区信号未形成",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 Apache-2.0",
-        "最近 20 天更新（新技术）",
-        "直接涉及 Shopify",
+        "许可证 MIT",
+        "最近 21 天更新（新技术）",
+        "已有公开使用者关注",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
-      "discovery_query": "shopify functions marketing analytics in:name,description,readme archived:false",
+      "discovery_query": "meta marketing api mcp in:name,description,readme archived:false",
       "discovery_queries": [
-        "shopify functions marketing analytics in:name,description,readme archived:false"
+        "meta marketing api mcp in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
       "matching_query_count": 1,
-      "capability_exposures": [],
+      "capability_exposures": [
+        {
+          "id": "potential_external_write",
+          "label_zh": "公开元数据提示可能具有对外发布、排程或评论管理能力",
+          "review_zh": "若后续评估，先逐项确认是否会发布、排程、创建草稿或管理评论；未获得单次书面授权不得连接真实主页。"
+        },
+        {
+          "id": "agent_or_mcp_integration",
+          "label_zh": "公开元数据提示可能与 Agent 或 MCP 工具连接有关",
+          "review_zh": "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
+        }
+      ],
       "automatic_adoption_allowed": false,
       "research_status": "research_only",
       "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
       "manual_review_requirements_zh": [
         "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
         "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。"
+        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。",
+        "若后续评估，先逐项确认是否会发布、排程、创建草稿或管理评论；未获得单次书面授权不得连接真实主页。",
+        "先检查工具清单、外部网络请求、权限范围和日志；不得提供 Token、Cookie、客户资料或真实广告写入权限。"
       ],
       "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
       "status": "frontier_candidate_metadata",
       "frontier_categories_zh": [
-        "Shopify 原生扩展与店铺能力",
-        "服务端追踪与转化信号",
         "营销自动化与广告投放",
+        "商品目录、数据源与动态商品广告",
         "AI 智能体、MCP 与工作流自动化"
-      ],
-      "frontier_window_days": 30,
-      "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
-    },
-    {
-      "source_id": "oss-1f5ed8cd6a2b4a03",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / HyVoid",
-      "provider": "GitHub",
-      "repository": "HyVoid/shopify-marketing-attribution",
-      "title_zh": "开源项目：HyVoid/shopify-marketing-attribution",
-      "description_original": "CRM-to-Shopify Marketing Attribution Excel Template & Free ROAS Calculator. Track B2B multi-channel revenue, offline quotes (HubSpot, Salesforce, Pipedrive), and 90+ day sales cycles using native XLOOKUP formulas—no SQL, no SaaS fees, instant CSV reconciliation for SMBs.",
-      "canonical_url": "https://github.com/HyVoid/shopify-marketing-attribution",
-      "homepage_url": "https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=repo_about&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution",
-      "default_branch": "main",
-      "language": "TypeScript",
-      "license_spdx": "Apache-2.0",
-      "topics": [
-        "b2b-ecommerce",
-        "crm",
-        "google-ads-scripts",
-        "marketing-attribution",
-        "multi-touch-attribution",
-        "revops",
-        "roas-calculator",
-        "shopify",
-        "campaigns",
-        "reporting"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "hotness_score": 0,
-      "open_issues": 0,
-      "created_at": "2026-06-28T09:40:47Z",
-      "project_age_days": 183,
-      "pushed_at": "2026-12-29T01:24:24Z",
-      "updated_at": "2026-12-06T03:54:31Z",
-      "age_days": 22,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 10,
-      "discovery_priority_score": 10,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 1,
-      "metadata_evidence_label_zh": "公开元数据较完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "主题标签",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "公开社区信号未形成",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 Apache-2.0",
-        "最近 22 天更新（新技术）",
-        "直接涉及 Shopify",
-        "涉及 Meta 投流或信号"
-      ],
-      "discovery_query": "shopify facebook conversions api in:name,description,readme archived:false",
-      "discovery_queries": [
-        "shopify facebook conversions api in:name,description,readme archived:false",
-        "shopify functions marketing analytics in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 2,
-      "capability_exposures": [],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "frontier_candidate_metadata",
-      "frontier_categories_zh": [
-        "Shopify 原生扩展与店铺能力",
-        "营销自动化与广告投放",
-        "归因、增量与数据分析"
       ],
       "frontier_window_days": 30,
       "frontier_status_zh": "近 30 天更新的前沿技术候选；须先按官方规则和本机隔离环境核验。"
