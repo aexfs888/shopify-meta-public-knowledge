@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope_zh": "Shopify 独立站使用 Meta、Facebook、Instagram 投流的第三方开源与前沿技术发现；仅作方案与工具参考，不替代官方规则。",
   "source_tier": "community_open_source",
-  "generated_at": "2026-12-29T10:23:56+08:00",
+  "generated_at": "2026-12-29T11:38:43+08:00",
   "provider": "GitHub and GitLab public repository metadata APIs",
   "metadata_only": true,
   "searched_queries": 21,
@@ -18,12 +18,12 @@
         "successful_queries": 11,
         "failed_queries": 0,
         "returned_repository_metadata": 440,
-        "reported_total_count_sum": 85008,
+        "reported_total_count_sum": 85024,
         "incomplete_query_count": 0,
-        "hard_rejected_observations": 423,
-        "below_minimum_quality_observations": 2,
+        "hard_rejected_observations": 429,
+        "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 15,
+        "qualifying_candidate_observations": 11,
         "rate_limit_wait_seconds": 0,
         "rate_limit_deferred_queries": 0,
         "license_enrichment_eligible_projects": 0,
@@ -61,42 +61,42 @@
         "query": "shopify meta ads in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 7074,
+        "reported_total_count": 7076,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBC81E:1604643:6B3319BC",
+          "request_id": "A192:30BE5:E4E05E:16C6CFE:6B332B43",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 29,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 36,
-        "below_minimum_quality_observations": 2,
+        "hard_rejected_observations": 40,
+        "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 2
+        "qualifying_candidate_observations": 0
       },
       {
         "provider": "GitHub",
         "query": "shopify facebook conversions api in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 2981,
+        "reported_total_count": 2982,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBC86F:16046C6:6B3319BD",
+          "request_id": "A192:30BE5:E4E0A8:16C6DAD:6B332B44",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 28,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -111,17 +111,17 @@
         "query": "meta marketing api mcp in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 11968,
+        "reported_total_count": 11972,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBC8C3:1604740:6B3319BE",
+          "request_id": "A192:30BE5:E4E0F7:16C6E23:6B332B45",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 27,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -136,42 +136,42 @@
         "query": "shopify web pixels in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 10708,
+        "reported_total_count": 10713,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBC90C:16047AE:6B3319BF",
+          "request_id": "A192:30BE5:E4E148:16C6E9E:6B332B46",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 26,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 39,
+        "hard_rejected_observations": 40,
         "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 1
+        "qualifying_candidate_observations": 0
       },
       {
         "provider": "GitHub",
         "query": "meta ads mcp in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 11725,
+        "reported_total_count": 11726,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBC968:160484D:6B3319C0",
+          "request_id": "A192:30BE5:E4E189:16C6F14:6B332B47",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 25,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -186,17 +186,17 @@
         "query": "meta conversions api server side tracking in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 27490,
+        "reported_total_count": 27492,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBC9CE:16048E0:6B3319C1",
+          "request_id": "A192:30BE5:E4E1CF:16C6F80:6B332B48",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 24,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -216,12 +216,12 @@
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBCA43:1604991:6B3319C2",
+          "request_id": "A192:30BE5:E4E20E:16C6FE5:6B332B49",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 23,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -241,12 +241,12 @@
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBCAB2:1604A46:6B3319C3",
+          "request_id": "A192:30BE5:E4E246:16C7043:6B332B4A",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 22,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -261,17 +261,17 @@
         "query": "meta ads creative ai open source in:name,description,readme archived:false",
         "outcome": "completed",
         "returned_repository_metadata": 40,
-        "reported_total_count": 7157,
+        "reported_total_count": 7158,
         "incomplete_results": false,
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBCAFE:1604AAC:6B3319C4",
+          "request_id": "A192:30BE5:E4E289:16C70B9:6B332B4B",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 21,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -291,20 +291,20 @@
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBCB73:1604B5D:6B3319C5",
+          "request_id": "A192:30BE5:E4E2D0:16C7139:6B332B4C",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 20,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
         "rate_limit_wait_seconds": 0,
-        "hard_rejected_observations": 39,
+        "hard_rejected_observations": 40,
         "below_minimum_quality_observations": 0,
         "risk_isolated_observations": 0,
-        "qualifying_candidate_observations": 1
+        "qualifying_candidate_observations": 0
       },
       {
         "provider": "GitHub",
@@ -316,12 +316,12 @@
         "license_enrichment": null,
         "response": {
           "http_status": 200,
-          "request_id": "BDA8:1119F3:DBCBDC:1604C11:6B3319C6",
+          "request_id": "A192:30BE5:E4E316:16C71B8:6B332B4D",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": 30,
             "remaining": 19,
-            "reset_epoch_seconds": 1798511096,
+            "reset_epoch_seconds": 1798515583,
             "resource": "search"
           }
         },
@@ -348,7 +348,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558c04a7f8bee-PDX",
+          "request_id": "a715c64acef6bd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -380,7 +380,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558d098b48bee-PDX",
+          "request_id": "a715c65c7c6cbd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -412,7 +412,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558d368c78bee-PDX",
+          "request_id": "a715c65eaa6ebd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -444,7 +444,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558db2df78bee-PDX",
+          "request_id": "a715c665dd6cbd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -476,7 +476,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558df69a38bee-PDX",
+          "request_id": "a715c6691dfcbd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -508,7 +508,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558e81acf8bee-PDX",
+          "request_id": "a715c6721d10bd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -540,7 +540,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558ea79b18bee-PDX",
+          "request_id": "a715c6743a3abd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -572,7 +572,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558ed7a198bee-PDX",
+          "request_id": "a715c676d97ebd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -604,7 +604,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558f0cb2c8bee-PDX",
+          "request_id": "a715c679ea92bd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -636,7 +636,7 @@
         },
         "response": {
           "http_status": 200,
-          "request_id": "a71558f2a91c8bee-PDX",
+          "request_id": "a715c67bcf78bd22-PDX",
           "retry_after_seconds": null,
           "rate_limit": {
             "limit": null,
@@ -663,14 +663,14 @@
   },
   "discovery_efficiency": {
     "returned_repository_metadata": 531,
-    "hard_rejected_observations": 511,
-    "below_minimum_quality_observations": 2,
+    "hard_rejected_observations": 517,
+    "below_minimum_quality_observations": 0,
     "risk_isolated_observations": 0,
-    "qualifying_candidate_observations": 18,
-    "unique_candidate_count": 13,
+    "qualifying_candidate_observations": 14,
+    "unique_candidate_count": 12,
     "note_zh": "返回条目按每条查询累计，可能含重复项目；唯一候选在硬性许可证、时效、平台关联和风险规则筛选后去重。"
   },
-  "repository_count": 13,
+  "repository_count": 12,
   "warnings": [],
   "safety": {
     "never_clone_or_execute": true,
@@ -754,14 +754,14 @@
         "campaigns",
         "automation"
       ],
-      "stars": 7967,
+      "stars": 7973,
       "forks": 1178,
-      "hotness_score": 8379.3,
-      "open_issues": 328,
+      "hotness_score": 8385.3,
+      "open_issues": 317,
       "created_at": "2026-11-25T10:35:45Z",
       "project_age_days": 33,
-      "pushed_at": "2026-12-29T02:23:45Z",
-      "updated_at": "2026-12-29T02:20:25Z",
+      "pushed_at": "2026-12-29T03:38:01Z",
+      "updated_at": "2026-12-29T03:29:09Z",
       "age_days": 0,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
@@ -892,89 +892,6 @@
       "discovery_query": "marketing attribution incrementality mmm shopify in:name,description,readme archived:false",
       "discovery_queries": [
         "marketing attribution incrementality mmm shopify in:name,description,readme archived:false"
-      ],
-      "discovery_providers": [
-        "GitHub"
-      ],
-      "matching_query_count": 1,
-      "capability_exposures": [],
-      "automatic_adoption_allowed": false,
-      "research_status": "research_only",
-      "research_status_zh": "仅限公开元数据研究；尚未安装、执行、审计或授权接入。",
-      "manual_review_requirements_zh": [
-        "阅读项目公开说明、许可证和依赖清单，确认实际用途与本次公开元数据一致。",
-        "在隔离环境完成最小化只读评估；不得在评估前接入真实 Meta、Shopify、客户或支付数据。",
-        "核对数据流、日志位置、网络访问和权限范围；不得提供 Token、Cookie、恢复资料或客户名单。"
-      ],
-      "adoption_rule_zh": "只作第三方技术参考；先用 Meta/Shopify 官方资料核验，再决定是否在本机隔离试用。不得把账户 Token、客户数据或真实广告写入第三方工具。",
-      "status": "candidate_verified_metadata"
-    },
-    {
-      "source_id": "oss-d79e1fa6db8939a3",
-      "source_tier": "community_open_source",
-      "publisher": "GitHub / automationbyexperts",
-      "provider": "GitHub",
-      "repository": "automationbyexperts/apis-scraping-e-commerce-deutschland",
-      "title_zh": "开源项目：automationbyexperts/apis-scraping-e-commerce-deutschland",
-      "description_original": "Die meistgenutzten E-Commerce-Scraper von Apify: Amazon.de, Kleinanzeigen, Otto, Kaufland, idealo, Zalando, Shopify, AliExpress, Temu. Wöchentlich aktualisiert.",
-      "canonical_url": "https://github.com/automationbyexperts/apis-scraping-e-commerce-deutschland",
-      "homepage_url": "https://automationbyexperts.com/apify",
-      "default_branch": "main",
-      "language": "Python",
-      "license_spdx": "MIT",
-      "topics": [
-        "amazon-de",
-        "apify",
-        "dach",
-        "deutschland",
-        "e-commerce",
-        "idealo",
-        "kaufland",
-        "kleinanzeigen",
-        "otto",
-        "preisueberwachung",
-        "scraping-api",
-        "web-scraping",
-        "shopify",
-        "automation"
-      ],
-      "stars": 1,
-      "forks": 0,
-      "hotness_score": 1,
-      "open_issues": 0,
-      "created_at": "2026-09-16T16:37:21Z",
-      "project_age_days": 103,
-      "pushed_at": "2026-12-28T16:34:56Z",
-      "updated_at": "2026-12-08T13:21:00Z",
-      "age_days": 20,
-      "freshness": "fresh_within_30_days",
-      "freshness_label_zh": "最近 30 天更新：新技术候选",
-      "quality_score": 9,
-      "discovery_priority_score": 9,
-      "discovery_priority_note_zh": "发现排序分只用于从公开元数据中排定人工研究先后；不代表安全、代码质量、功能真实性、盈利能力或可直接采用。",
-      "metadata_evidence_score": 1,
-      "metadata_evidence_label_zh": "公开元数据较完整",
-      "metadata_verified_fields_zh": [
-        "许可证",
-        "足够的公开简介",
-        "主要语言",
-        "主题标签",
-        "默认分支",
-        "更新时间和推送时间"
-      ],
-      "metadata_missing_fields_zh": [],
-      "metadata_evidence_note_zh": "只衡量本次公开元数据是否足以支持初步研究；不代表代码安全、功能真实、供应商可靠或可以接入真实账户。",
-      "public_community_signal_label_zh": "公开社区信号未形成",
-      "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
-      "selection_reasons_zh": [
-        "许可证 MIT",
-        "最近 20 天更新（新技术）",
-        "直接涉及 Shopify",
-        "涉及自动化或 AI 助手"
-      ],
-      "discovery_query": "shopify product feed catalog advertising in:name,description,readme archived:false",
-      "discovery_queries": [
-        "shopify product feed catalog advertising in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
@@ -1286,10 +1203,10 @@
       "hotness_score": 0,
       "open_issues": 0,
       "created_at": "2026-07-09T03:26:33Z",
-      "project_age_days": 172,
+      "project_age_days": 173,
       "pushed_at": "2026-12-29T01:19:05Z",
       "updated_at": "2026-12-09T03:33:36Z",
-      "age_days": 19,
+      "age_days": 20,
       "freshness": "fresh_within_30_days",
       "freshness_label_zh": "最近 30 天更新：新技术候选",
       "quality_score": 11,
@@ -1311,20 +1228,19 @@
       "public_community_signal_note_zh": "仅按公开星标、Fork 和项目年龄提示社区信号；不代表安全、可信、合规、效果或适合接入。",
       "selection_reasons_zh": [
         "许可证 Apache-2.0",
-        "最近 19 天更新（新技术）",
+        "最近 20 天更新（新技术）",
         "直接涉及 Shopify",
         "涉及 Meta 投流或信号",
         "涉及自动化或 AI 助手"
       ],
-      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
+      "discovery_query": "shopify functions marketing analytics in:name,description,readme archived:false",
       "discovery_queries": [
-        "shopify meta ads in:name,description,readme archived:false",
         "shopify functions marketing analytics in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
-      "matching_query_count": 2,
+      "matching_query_count": 1,
       "capability_exposures": [],
       "automatic_adoption_allowed": false,
       "research_status": "research_only",
@@ -1471,17 +1387,15 @@
         "直接涉及 Shopify",
         "涉及 Meta 投流或信号"
       ],
-      "discovery_query": "shopify meta ads in:name,description,readme archived:false",
+      "discovery_query": "shopify facebook conversions api in:name,description,readme archived:false",
       "discovery_queries": [
-        "shopify meta ads in:name,description,readme archived:false",
         "shopify facebook conversions api in:name,description,readme archived:false",
-        "shopify web pixels in:name,description,readme archived:false",
         "shopify functions marketing analytics in:name,description,readme archived:false"
       ],
       "discovery_providers": [
         "GitHub"
       ],
-      "matching_query_count": 4,
+      "matching_query_count": 2,
       "capability_exposures": [],
       "automatic_adoption_allowed": false,
       "research_status": "research_only",
